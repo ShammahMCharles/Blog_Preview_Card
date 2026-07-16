@@ -2,3 +2,34 @@ body{
     background-color: yellow;
     text-align: center;
 }
+.blog {
+    background-color: white;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    width: 300px;
+    height: 500px;
+    margin: auto;
+    text-align: center;
+    font-family: arial;
+    border-radius: 6%;
+}
+
+img{
+    border-radius: 8%;
+    width: 90%;
+    padding: 5%;
+}
+
+h1{
+    font-size: 22px;
+    font-family: "Outfit", sans-serif;
+    color:  hsl(0, 0%, 0%);
+    display: flex;
+}
+
+p{
+    color:  hsl(0, 0%, 0%);
+    font-size: 15px;
+    font-family: "Outfit", sans-serif;
+
+   
+}
