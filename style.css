@@ -1,10 +1,18 @@
 body{
     background-color:hsl(47, 88%, 63%);
     font-size: 16px;
+    
+}
+.card{
+     box-shadow: 9px 10px 1px 1px rgba(0, 0, 0, 1.00);
 }
 
 .card-title{
     color: hsl(47, 88%, 63%);
+}
+
+p{
+    font-family: "Figtree",sans-serif;
 }
 
 
